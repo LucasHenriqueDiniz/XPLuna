@@ -1,63 +1,30 @@
 # XPLuna
 
-Tema do **Windows XP (Luna)** para o Discord, feito para o [Vencord](https://vencord.dev).
+<img src="screenshots/conversa.png" alt="Discord looking like a Windows XP program: blue title bar, menu bar, beveled buttons and the open channel as a tab" width="100%" />
 
-Barra de título com o gradiente azul do Luna, barra de menu, abas de janela,
-botões biselados, campos afundados e barra de rolagem com setas — inclusive nas
-telas que o Discord costuma esquecer: Loja, Missões, Nitro, chamada de voz,
-visualizador de imagem e os modais.
+**[Download the theme](https://raw.githubusercontent.com/LucasHenriqueDiniz/XPLuna/main/XPLuna.theme.css)** · Makes Discord look like Windows XP, with the blue Luna style. It is a theme for [Vencord](https://vencord.dev), in one file.
 
-![Conversa](screenshots/conversa.png)
+It covers the title bar, a menu bar that works, buttons, fields and scroll bars, and also the screens themes tend to forget: Shop, Quests, Nitro, voice calls, the image viewer and every dialog.
 
-## Instalação
+<img src="screenshots/loja.png" alt="The Shop of Discord with the theme" width="100%" />
 
-1. Baixe o `XPLuna.theme.css`.
-2. Coloque em `%APPDATA%\Vencord\themes` (Windows) ou na pasta de temas do seu
-   sistema — o botão **Abrir pasta de temas** nas configurações do Vencord leva
-   até lá.
-3. Ative em **Configurações do Vencord → Temas**.
+## Installing it
 
-Não precisa de plugin nenhum. O tema importa o
-[midnight](https://github.com/refact0r/midnight-discord) do refact0r como base,
-então a internet é necessária no primeiro carregamento.
+1. Download [`XPLuna.theme.css`](XPLuna.theme.css).
+2. In Discord, open **Settings → Vencord → Themes** and click **Open Themes Folder**.
+3. Put the file there and turn the theme on.
 
-## Mais telas
+It needs no plugin. It needs a connection the first time, since it builds on another theme, [midnight](https://github.com/refact0r/midnight-discord).
 
-| Amigos | Loja |
-|---|---|
-| ![Amigos](screenshots/amigos.png) | ![Loja](screenshots/loja.png) |
+## Good to know
 
-| Chamada de voz | Servidor |
-|---|---|
-| ![Chamada](screenshots/chamada.png) | ![Servidor](screenshots/servidor.png) |
+- It is made for the desktop app. In the browser there is no title bar to draw.
+- It does not work together with the **RadialStatus** plugin: both change the shape of the avatars.
+- The menu follows the language of your Discord.
+- It is measured to stay light: [CLAUDE.md](CLAUDE.md) says what makes a Discord theme slow and what was left out because of that.
 
-## O que está coberto
+## Credits
 
-- Moldura de janela, barra de título e barra de menu funcional
-  (Caixa de Entrada, Ajuda, DevTools)
-- Aba de janela para o canal aberto, encaixada no painel da conversa
-- Botões, campos, sliders e barras de rolagem no estilo Luna
-- Modais com moldura de janela e X vermelho
-- Loja, Missões e Nitro
-- Tela de chamada de voz e visualizador de imagem
-- Markdown: bloco de código, citação e spoiler
+Built on [midnight](https://github.com/refact0r/midnight-discord), by refact0r. [XP.css](https://botoxparty.github.io/XP.css/), by botoxparty, was the reference for the look.
 
-## Compatibilidade
-
-- Discord desktop (Electron). No navegador falta a barra de título nativa.
-- **RadialStatus**: incompatível. O tema deixa os avatares quadrados removendo
-  a máscara SVG, que é a mesma que o RadialStatus usa para desenhar o anel.
-- Idioma: os rótulos da barra de menu saem do `aria-label` do próprio Discord,
-  então acompanham o idioma do app.
-
-## Performance
-
-O tema é medido, não estimado: inserir um nó no DOM custa ~6 ms com ele ligado
-(contra ~1 ms sem tema). A regra que mais pesa em tema de Discord é `:has()`
-com sujeito próximo da raiz — uma única regra dessas levou esse número a 89 ms
-durante o desenvolvimento e foi removida. Detalhes em [CLAUDE.md](CLAUDE.md).
-
-## Créditos
-
-- Base: [midnight](https://github.com/refact0r/midnight-discord) — refact0r
-- Referência visual: [XP.css](https://botoxparty.github.io/XP.css/) — botoxparty
+This theme has no connection with Discord or Microsoft.
